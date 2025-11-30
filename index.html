@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Hackwithhet!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffcccc, #ff9999);
+            color: #333;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+        }
+        h1 {
+            font-size: 3em;
+            color: #ff3366;
+        }
+        p {
+            font-size: 1.5em;
+            margin: 20px 0;
+        }
+        .cake {
+            font-size: 4em;
+            margin: 20px 0;
+        }
+        .message {
+            background: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            border-radius: 12px;
+            display: inline-block;
+            max-width: 600px;
+        }
+        .music-btn {
+            margin-top: 30px;
+            padding: 15px 30px;
+            background: #ff3366;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .music-btn:hover {
+            background: #cc2852;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Happy Birthday, Hackwithhet! 🎉</h1>
+    <div class="cake">🎂</div>
+    <div class="message">
+        <p>Wishing you a fantastic birthday filled with joy, laughter, and all the hacks you love!</p>
+        <p>May your year ahead be as awesome as you are. Keep coding and conquering!</p>
+        <p>Cheers to another year of epic adventures! 🥳</p>
+    </div>
+
+    <!-- Play Music Button -->
+    <button class="music-btn" onclick="toggleMusic()">▶ Play Music</button>
+
+    <!-- SAFE MUSIC (ROYALTY-FREE) -->
+    <audio id="birthdayMusic" 
+        type="audio/mpeg" 
+        preload="auto"
+        loop
+        src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_f62c1a3b86.mp3?filename=birthday-117371.mp3">
+    </audio>
+
+    <script>
+        const music = document.getElementById('birthdayMusic');
+        const button = document.querySelector('.music-btn');
+
+        function toggleMusic() {
+            if (music.paused) {
+                music.play().catch(e => console.log(e));
+                button.textContent = '⏸ Pause Music';
+            } else {
+                music.pause();
+                button.textContent = '▶ Play Music';
+            }
+        }
+    </script>
+</body>
+          </html>
